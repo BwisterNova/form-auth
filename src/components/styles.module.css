@@ -1,0 +1,40 @@
+.background {
+  display: block;
+  position: absolute;
+  transform: translate(-50%, 50%);
+  left: 50%;
+  /* top: 50%; */
+  /* background-color: rgba(255, 255, 255, 0.4);
+  width: 500px;
+  height: 500px; */
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.inputForm {
+  padding: 1rem 3rem;
+  width: 100%;
+  background: transparent;
+  border: 1px solid #000;
+  border-radius: 5px;
+}
+
+.submit {
+  padding: 0.5rem 3rem;
+  cursor: pointer;
+  background: #dc6dc9;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  transition: background 0.3s ease;
+}
+
+.submit:hover {
+  background: #b45da5;
+}
