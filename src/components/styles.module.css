@@ -64,9 +64,11 @@
   color: #fff;
   font-size: 1rem;
   outline: none;
+  max-width: 333px;
   transition:
     border-color 0.3s ease,
     box-shadow 0.3s ease;
+  
 }
 
 .inputForm::placeholder {
@@ -137,6 +139,7 @@
   .inputForm {
     padding: 0.8rem 0.8rem 0.8rem 2.5rem;
     font-size: 0.9rem;
+    max-width: 250px;
   }
 
   .icon {
