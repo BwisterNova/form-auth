@@ -1,40 +1,259 @@
+/* Background container for the form */
 .background {
-  display: block;
-  position: absolute;
-  transform: translate(-50%, 50%);
-  left: 50%;
-  /* top: 50%; */
-  /* background-color: rgba(255, 255, 255, 0.4);
-  width: 500px;
-  height: 500px; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 1rem;
 }
 
+/* Card container with glassmorphism effect */
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+/* Title styling */
+.title {
+  font-size: 2rem;
+  color: #fff;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+/* Form container */
 .container {
   display: flex;
   flex-direction: column;
-  row-gap: 1rem;
-  justify-content: center;
-  align-items: center;
+  gap: 1.5rem;
 }
 
-.inputForm {
-  padding: 1rem 3rem;
+/* Input wrapper for positioning icons */
+.inputWrapper {
+  position: relative;
   width: 100%;
-  background: transparent;
-  border: 1px solid #000;
-  border-radius: 5px;
 }
 
+/* Icon styling inside inputs */
+.icon {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #fff;
+  opacity: 0.7;
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
+/* Input form styling */
+.inputForm {
+  padding: 1rem 1rem 1rem 3rem; /* Left padding for icon */
+  width: 100%;
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.inputForm::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.inputForm:focus {
+  border-color: #fff;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+/* Submit button styling */
 .submit {
-  padding: 0.5rem 3rem;
+  padding: 0.75rem 2rem;
   cursor: pointer;
-  background: #dc6dc9;
+  background: linear-gradient(135deg, #ff6b6b, #ffa500);
   color: #fff;
   border: none;
-  border-radius: 10px;
-  transition: background 0.3s ease;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition:
+    background 0.3s ease,
+    transform 0.2s ease;
+  margin-top: 0.5rem;
 }
 
 .submit:hover {
-  background: #b45da5;
+  background: linear-gradient(135deg, #ff5252, #ff8c00);
+  transform: translateY(-2px);
+}
+
+.submit:active {
+  transform: translateY(0);
+}
+
+/* Link styling */
+.link {
+  margin-top: 1rem;
+}
+
+.link p {
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+.link a {
+  color: #ffeb3b;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.link a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive design for mobile */
+@media (max-width: 768px) {
+  .card {
+    padding: 1.5rem;
+    max-width: 90%;
+  }
+
+  .title {
+    font-size: 1.5rem;
+  }
+
+  .inputForm {
+    padding: 0.8rem 0.8rem 0.8rem 2.5rem;
+    font-size: 0.9rem;
+  }
+
+  .icon {
+    left: 0.8rem;
+    width: 1rem;
+    height: 1rem;
+  }
+
+  .submit {
+    padding: 0.6rem 1.5rem;
+    font-size: 0.9rem;
+  }
+}
+
+/* Dashboard styles */
+.dashboardBackground {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  padding: 1rem;
+}
+
+.dashboardCard {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 3rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  width: 100%;
+  max-width: 600px;
+  text-align: center;
+  color: #fff;
+}
+
+.dashboardTitle {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  font-weight: 700;
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.userIcon {
+  width: 2rem;
+  height: 2rem;
+  color: #fff;
+}
+
+.userText {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.description {
+  font-size: 1rem;
+  margin-bottom: 2rem;
+  line-height: 1.5;
+}
+
+.logoutButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 2rem;
+  background: linear-gradient(135deg, #ff6b6b, #ffa500);
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 0.3s ease,
+    transform 0.2s ease;
+}
+
+.logoutButton:hover {
+  background: linear-gradient(135deg, #ff5252, #ff8c00);
+  transform: translateY(-2px);
+}
+
+.logoutIcon {
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
+/* Responsive for dashboard */
+@media (max-width: 768px) {
+  .dashboardCard {
+    padding: 2rem;
+    max-width: 90%;
+  }
+
+  .dashboardTitle {
+    font-size: 2rem;
+  }
+
+  .userText {
+    font-size: 1rem;
+  }
+
+  .description {
+    font-size: 0.9rem;
+  }
+
+  .logoutButton {
+    padding: 0.6rem 1.5rem;
+    font-size: 0.9rem;
+  }
 }
