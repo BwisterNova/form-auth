@@ -1,21 +1,13 @@
 import { useState } from "react";
 import "./App.css";
-import SignIn from "./components/SignIn";
-import SignUp from "./components/SignUp";
-import Dashboard from "./components/Dashboard";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
+// App component: Main application component (routing is now handled in main.jsx)
 function App() {
   return (
-    <>
-      <Router>
-        <Routes>
-          <Route path="/" element={<SignIn />} />
-          <Route path="/signup" element={<SignUp />} />
-          <Route path="/dashboard" element={<Dashboard />} />
-        </Routes>
-      </Router>
-    </>
+    <div>
+      {/* This component is no longer handling routing */}
+      {/* Routing is managed by RouterProvider in main.jsx */}
+    </div>
   );
 }
 

@@ -1,9 +1,15 @@
 import styles from "./styles.module.css";
 import { User, Mail, Lock } from "lucide-react";
 import { Link } from "react-router-dom";
+import { useState } from "react";
 
 // SignUp component: Handles user sign-up form with name, email, and password inputs
 export default function SignUp() {
+  const { email, setEmail } = useState("");
+  const { password, setPassword } = useState("");
+  const { error, setError } = useState("");
+  const { loading, setLoading } = useState("");
+
   return (
     <div className={styles.background}>
       <div className={styles.card}>
@@ -50,7 +56,7 @@ export default function SignUp() {
           </button>
           <span className={styles.link}>
             <p>
-              Already have an account? <Link to="/">Sign In</Link>
+              Already have an account? <Link to="/signin">Sign In</Link>
             </p>
           </span>
         </form>

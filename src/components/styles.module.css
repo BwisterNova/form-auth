@@ -64,11 +64,10 @@
   color: #fff;
   font-size: 1rem;
   outline: none;
-  max-width: 333px;
+  max-width: 350px;
   transition:
     border-color 0.3s ease,
     box-shadow 0.3s ease;
-  
 }
 
 .inputForm::placeholder {
